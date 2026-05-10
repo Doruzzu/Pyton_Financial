@@ -4,4 +4,5 @@
     <option name="pathToExecutable" value="/opt/anaconda3/bin/black" />
     <option name="sdkName" value="Python 3.11 (Pyton_Financial)" />
   </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="Python 3.13 (Pyton_Financial)" project-jdk-type="Python SDK" />
 </project>
